@@ -425,7 +425,7 @@ textarea.in { min-height: 84px; resize: vertical; }
 @keyframes story-fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 .story-top { display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; }
 .story-who { display: flex; align-items: center; gap: 10px; background: none; border: 0; color: #fff; text-align: left; }
-.story-who span { display: flex; flex-direction: column; }
+.story-who > span:not(.av) { display: flex; flex-direction: column; }
 .story-who small { opacity: .8; font-size: 12px; }
 .story-who .av { border-radius: 50%; color: var(--ink); }
 .story-x { color: #fff; border-color: rgba(255, 255, 255, .4); }
@@ -577,7 +577,7 @@ textarea.in { min-height: 84px; resize: vertical; }
 .wa-back svg, .wa-call svg { width: 22px; height: 22px; fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .wa-who { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; padding: 0; background: none; border: 0; color: #fff; text-align: left; }
 .wa-who .av { border-radius: 50%; border: 0; box-shadow: none; color: var(--ink); }
-.wa-who span { min-width: 0; display: flex; flex-direction: column; }
+.wa-who > span:not(.av) { min-width: 0; display: flex; flex-direction: column; }
 .wa-who b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .wa-who small { font-size: 12px; opacity: .9; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .wa-body { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 4px; margin: 0; padding: 10px 12px; padding-left: max(12px, env(safe-area-inset-left, 0px)); padding-right: max(12px, env(safe-area-inset-right, 0px)); list-style: none; }
